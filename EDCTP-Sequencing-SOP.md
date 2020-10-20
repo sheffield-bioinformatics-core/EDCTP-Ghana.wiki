@@ -9,7 +9,7 @@
 
 ### Start Run
 
-1. Click `Start`, at the top left of the MinKNOW window
+1. Click "Start", at the top left of the MinKNOW window
 2. Enter an `Experiment Name`. We suggest using consecutively numbered runs using the following format `EDCTP-GHANA-001`
 3. Enter the same name in the `Sample ID` box
 4. Click "Load Saved Settings" and select `sarscov2` to load the correct defaults
